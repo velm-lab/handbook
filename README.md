@@ -14,7 +14,8 @@ This is the operating guide for the Velm organization. The companion compiler re
 6. [Release, changelog and announcements](guides/releases.md)
 7. [Rights, contributions and security reports](guides/rights-and-security.md)
 8. [Repository launch checklist](guides/launch.md)
-9. [Decision record template](templates/decision.md)
+9. [Repository applicability and enforcement](guides/repository-rules.md)
+10. [Decision record template](templates/decision.md)
 
 ## Where rules actually run
 
@@ -25,3 +26,7 @@ Product-specific versions, required jobs, critical paths and exact scope records
 ## Contribution and rights
 
 Maintained by `velm-labs`, with external contributions closed. Original handbook materials are proprietary; see [LICENSE](LICENSE) and [CONTRIBUTING.md](CONTRIBUTING.md). Original product restrictions do not replace dependency licenses. Source visibility, use permission, package publication and deployment are separate decisions.
+
+## Repository checks
+
+See [documentation controls](docs/CONTROLS.md) for local commands, required checks, integration policy and server-protection limits.

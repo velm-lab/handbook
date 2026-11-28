@@ -1,0 +1,9 @@
+{
+  "schema": "velm-documentation/1",
+  "repository": "velm-lab/handbook",
+  "maintainer": "velm-labs",
+  "node": "22.22.3",
+  "requiredCheck": "documentation",
+  "externalNetworkLinksRequired": false,
+  "sourcePolicyChangesRequireMaintainerReview": true
+}

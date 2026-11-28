@@ -18,4 +18,4 @@
 
 ## Current status
 
-The compiler is a frozen, locally verified developer-preview candidate; its source publication remains unapproved. The owner has approved publishing this handbook and the organization profile first. Those documentation repositories do not qualify the compiler: there are no new hosted compiler runs, product required-status settings, public packages or active organization-wide handbook enforcement to claim. Package releases and chain/cloud work remain unapproved.
+The compiler is a frozen, locally verified developer-preview candidate; its source publication remains unapproved. The owner has approved publishing this handbook and the organization profile first. Those documentation repositories do not qualify the compiler: there are no new hosted compiler runs, product required-status settings, public packages or active organization-wide handbook enforcement to claim. Documentation-specific rollout is recorded separately in [repository rules](repository-rules.md). Package releases and chain/cloud work remain unapproved.

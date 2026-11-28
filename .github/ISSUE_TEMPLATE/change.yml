@@ -1,0 +1,11 @@
+name: Maintainer change
+description: Scope a documentation or governance change.
+title: "docs: "
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Include acceptance, exclusions, validation and compatibility.
+    validations:
+      required: true

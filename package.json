@@ -1,0 +1,22 @@
+{
+  "name": "velm-handbook-docs",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.22.3"
+  },
+  "scripts": {
+    "test": "node --test tools/docs/check-links.test.mjs && npm run lint && npm run check:links",
+    "lint": "markdownlint-cli2 \"**/*.md\" \"#node_modules\"",
+    "check:links": "node tools/docs/check-links.mjs"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "0.24.2",
+    "markdown-it": "15.0.3",
+    "github-slugger": "2.0.0",
+    "parse5": "8.1.1"
+  },
+  "overrides": {
+    "katex": "0.18.2"
+  }
+}

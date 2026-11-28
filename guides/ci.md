@@ -20,3 +20,7 @@ Standard covers strict JVM/architecture checks, real quality/checksum violations
 For established history, trusted-base controls choose the critical catalog and inspect previously merged scope records. First-root bootstrap is a narrowly owner-reviewed exception; it is not an external trust anchor or permission to repeat the exception later. License/third-party-notice root files are in the product's critical catalog.
 
 Source CI declarations and CODEOWNERS do not install server push/merge protection. Check plan eligibility, actual rules and bypass settings after repository creation. Previously, the private/free configuration rejected branch protection; no billing or visibility change is authorized here. Hosted Linux verification for the current local candidate has not run. Old deleted CI URLs cannot qualify changed source.
+
+## Documentation repositories
+
+The compiler controls above apply to the product only. The handbook and organization profile use their own lighter documentation workflow; see [repository applicability and verified enforcement](repository-rules.md). Documentation CI never substitutes for compiler qualification.
